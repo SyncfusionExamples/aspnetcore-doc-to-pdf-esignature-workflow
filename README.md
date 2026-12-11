@@ -38,5 +38,5 @@ Key packages (see [Convert-Word-Document-to-PDF.csproj](ASP-NET-Core-PDF-Viewer/
 
 ## Related documentation
 
-- [Signature annotation in the ASP.NET Core PDF Viewer](https://help.syncfusion.com/document-processing/pdf/pdf-viewer/asp-net-core/annotation/signature-annotation)
-- [Convert Word documents to PDF in ASP.NET Core](https://help.syncfusion.com/document-processing/word/conversions/word-to-pdf/net/convert-word-document-to-pdf-in-asp-net-core)
+- [Signature annotation in the ASP.NET Core PDF Viewer](https://help.syncfusion.com/document-processing/pdf/pdf-viewer/asp-net-core/annotation/signature-annotation): explains how to add and configure signature annotations in the PDF Viewer. The sample uses this in `Index.cshtml` to add a signature to page 1 when the document loads.
+- [Convert Word documents to PDF in ASP.NET Core](https://help.syncfusion.com/document-processing/word/conversions/word-to-pdf/net/convert-word-document-to-pdf-in-asp-net-core): explains how to convert Word files to PDF with the DocIO and DocIORenderer libraries. The sample uses this in `HomeController.cs` for the template download and the uploaded file conversion.
