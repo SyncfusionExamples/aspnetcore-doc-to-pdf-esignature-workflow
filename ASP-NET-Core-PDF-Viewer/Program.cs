@@ -6,11 +6,9 @@ builder.Services.AddControllersWithViews();
 var app = builder.Build();
 
 // Host the app under a sub-path (for example /pdf-sample) when PathBase is set.
-var pathBase = app.Configuration["PathBase"];
-if (!string.IsNullOrWhiteSpace(pathBase))
-{
-    app.UsePathBase(pathBase);
-}
+// Base path = repo name (virtual directory)
+app.UsePathBase("/aspnetcore-doc-to-pdf-esignature-workflow");
+
 
 // Configure the HTTP request pipeline.
 if (!app.Environment.IsDevelopment())
